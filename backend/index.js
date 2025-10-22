@@ -21,8 +21,8 @@ app.get("/users", (req, res) => {
     res.json({
         message: "this message from users route",
         data: [
-            { id: 1, name: "Jyoti Nehara" },
-            { id: 2, name: "Pradeep" },
+            { id: 1, name: "user1" },
+            { id: 2, name: "user2" },
         ]
     });
 });
