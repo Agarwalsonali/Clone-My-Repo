@@ -17,6 +17,12 @@ app.get("/hello", (req, res) => {
     });
 });
 
+app.get('/about-us',(req,res)=>{
+    res.json({
+        message: "this message is from about-us route"
+    });
+})
+
 app.get("/users", (req, res) => {
     res.json({
         message: "this message from users route",
